@@ -1,4 +1,4 @@
-# **Welcome to the Stickr wiki!**
+## **Welcome to the Stickr wiki!**
 
 #### Stickr is a clone of the popular photography website, Flickr, with a focus on graffiti!
 
