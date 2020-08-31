@@ -11,16 +11,16 @@ The app components will have the following structure:
 The following will render in the App between NavBar and Footer:
 
 * /
-  * Homepage/WelcomePage
+  * Homepage/WelcomePageComponent
 
 * /login
-  * SessionForm
+  * SessionFormComponent
 
 * /signup
-  * SessionForm
+  * SessionFormComponent
 
 * /home
-  * Dashboard
+  * DashboardComponent
 
 * /user/:id
   * UserComponent
