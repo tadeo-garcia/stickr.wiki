@@ -3,12 +3,14 @@
 ##### Upload, follow and comment on your favorite stickrs from around the world!
 
 
-[MVP-List](https://github.com/tadeo-garcia/stickr/wiki/MVP-List)
 
-[Backend Routes](https://github.com/tadeo-garcia/stickr/wiki/Backend-Routes)
+# Stickr Wiki:  
+* [MVP-List](https://github.com/tadeo-garcia/stickr/wiki/MVP-List)
 
-[Frontend Routes](https://github.com/tadeo-garcia/stickr/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/tadeo-garcia/stickr/wiki/Backend-Routes)
 
-[Schema](https://github.com/tadeo-garcia/stickr/wiki/Schema)
+* [Frontend Routes](https://github.com/tadeo-garcia/stickr/wiki/Frontend-Routes)
 
-[Sample State](https://github.com/tadeo-garcia/stickr/wiki/Sample-State)
+* [Schema](https://github.com/tadeo-garcia/stickr/wiki/Schema)
+
+* [Sample State](https://github.com/tadeo-garcia/stickr/wiki/Sample-State)
