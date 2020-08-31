@@ -23,7 +23,7 @@
     
     * Photos: {
 
-    >   1: {
+>   1: {
 >          id: 1,
 >          description: "golden gate",
 >          commentId: {1,3}
@@ -39,14 +39,14 @@
     
     * Comments: {
 
-      1: {
-         id: 1,
-         content: "cool!"
-         },
-      2: {
-         id: 2,
-         description: "awesome"
-    }
+>       1: {
+>          id: 1,
+>          content: "cool!"
+>          },
+>       2: {
+>          id: 2,
+>          description: "awesome"
+>     }
 
   } 
 
