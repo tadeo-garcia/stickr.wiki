@@ -28,5 +28,6 @@ Photo has_many comments (commentId)
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
+| content       | string      | not null                  |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
