@@ -23,7 +23,7 @@
     
     * Photos: {
 
->   1: {
+>       1: {
 >          id: 1,
 >          description: "golden gate",
 >          commentId: {1,3}
