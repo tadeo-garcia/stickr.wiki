@@ -1,5 +1,5 @@
 _# HTML_
-  *_GET /_
+  * _GET /_
      * Renders home page
         * The home page includes a navigation bar with all features, as well as a footer with features
 
@@ -12,15 +12,15 @@ _# API Endpoints_
     * sign-up for an account
 
 ## session
-  *_POST api/session_
+  * _POST api/session_
     * Login to your account
-  *_DELETE api/session_
+  * _DELETE api/session_
     * Logout of your account
 
 ## photos
-  *_GET api/users/:id/photos_
+  * _GET api/users/:id/photos_
     * Returns all photos associated to that userId
-  *_GET api/users/:id/photos/:id_
+  * _GET api/users/:id/photos/:id_
     * Returns an individual photo associated to a photo of that id, belonging to a certain user
 
 
