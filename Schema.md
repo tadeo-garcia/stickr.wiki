@@ -10,25 +10,15 @@
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
-User has_many photos (photoId)
+User has_many photos (foreignKey userId)
 
 ## Photos
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
 | location      | string      | not null, indexed, unique |
-| commentId     | integer     | not null, indexed, unique |
+| userId     | integer     | not null, indexed, unique |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
-Photo has_many comments (commentId)
-
-
-## Comments
-
-| Column Name   | Data Type   | Details                   |
-|-----------    | ----------- | ------------------------- |  
-| id            | integer     | not null, primary key     |
-| content       | string      | not null                  |
-| created_at    | datetime    | not null                  |
-| updated_at    | datetime    | not null                  |
+Photos belongs_to users (foreignKey userId)
