@@ -1,6 +1,9 @@
 {
+
   * Entities: {
+
     * Users: {
+
 >        1: {
 >           id: 1,
 >           username: "horfe",
@@ -15,21 +18,27 @@
 >          about-me: "writer from San Francisco",
 >          photoId: {5,7,8,9} 
 >       }
-    }
+
+    },
     
     * Photos: {
-      1: {
-         id: 1,
-         description: "golden gate",
-         commentId: {1,3}
-         },
-      2: {
-         id: 2,
-         description: "eiffel tower",
-         commentId: {2,4}
+
+    >   1: {
+>          id: 1,
+>          description: "golden gate",
+>          commentId: {1,3}
+>          },
+>       2: {
+>          id: 2,
+>          description: "eiffel tower",
+>          commentId: {2,4}
+
     }
+
+
     
     * Comments: {
+
       1: {
          id: 1,
          content: "cool!"
