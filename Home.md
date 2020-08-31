@@ -4,7 +4,11 @@
 
 
 [MVP-List](https://github.com/tadeo-garcia/stickr/wiki/MVP-List)
+
 [Backend Routes](https://github.com/tadeo-garcia/stickr/wiki/Backend-Routes)
+
 [Frontend Routes](https://github.com/tadeo-garcia/stickr/wiki/Frontend-Routes)
+
 [Schema](https://github.com/tadeo-garcia/stickr/wiki/Schema)
+
 [Sample State](https://github.com/tadeo-garcia/stickr/wiki/Sample-State)
