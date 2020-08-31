@@ -6,7 +6,6 @@
 | session_token | string      | not null, indexed, unique |
 | password      | string      | not null                  |
 | about-me      | string      | optional                  |
-| photoId       | integer     | not null, indexed, unique |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
