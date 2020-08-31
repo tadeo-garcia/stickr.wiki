@@ -4,8 +4,8 @@
 
     * Users: {
 
->        1: {
->           id: 1,
+          >1: {
+            >id: 1,
 >           username: "horfe",
 >           email: "hauntedhorfe@saeio.pal",
 >           about-me: "writer from Paris",
