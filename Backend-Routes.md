@@ -1,9 +1,9 @@
-_# HTML_
+# _HTML_
   * _GET /_
      * Renders home page
         * The home page includes a navigation bar with all features, as well as a footer with features
 
-_# API Endpoints_
+# _API Endpoints_
 
 ## users
   * _GET api/users/:id_
