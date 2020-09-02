@@ -15,8 +15,9 @@ User has_many photos (foreignKey userId)
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
-| location      | string      | not null, indexed, unique |
-| userId     | integer     | not null, indexed, unique |
+| location      | string      | not null, indexed,        |
+| url           | string      | not null, indexed, unique |
+| userId        | integer     | not null, indexed, unique |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
