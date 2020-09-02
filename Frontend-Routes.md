@@ -25,5 +25,5 @@ The following will render in the App between NavBar and Footer:
 * /user/:id
   * UserComponent
 
-* /user/photo/:id
+* /user/:id/photo/:id
   * PhotoComponent
