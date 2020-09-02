@@ -18,7 +18,7 @@
     * Logout of your account
 
 ## photos
-  * _GET api/users/:id/photos_
+  * _GET api/:id/photos_
     * Returns all photos associated to that userId
   * _GET api/users/:id/photos/:id_
     * Returns an individual photo associated to a photo of that id, belonging to a certain user
