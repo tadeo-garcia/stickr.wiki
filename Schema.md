@@ -6,6 +6,7 @@
 | session_token | string      | not null, indexed, unique |
 | password      | string      | not null                  |
 | about-me      | string      | optional                  |
+| photoId       | string      |                           | 
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
@@ -15,9 +16,9 @@ User has_many photos (foreignKey userId)
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
-| location      | string      | not null, indexed,        |
+| description   | string      | not null, indexed,        |
 | url           | string      | not null, indexed, unique |
-| userId        | integer     | not null, indexed, unique |
+| userId        | integer     | not null, indexed,        |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
