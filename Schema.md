@@ -6,11 +6,9 @@
 | session_token | string      | not null, indexed, unique |
 | password      | string      | not null                  |
 | about-me      | string      | optional                  |
-| photoId       | string      |                           | 
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
-User has_many photos (foreignKey userId)
 
 ## Photos
 | Column Name   | Data Type   | Details                   |
