@@ -5,8 +5,8 @@
     - 1: {
 
       - id: 1,
-      - username: "horfe",
-      - about-me: "writer from Paris",
+      - username: "mkue",
+      - about-me: "writer from the bay",
       - photoId: [1,2,6,7]
 
     },
@@ -14,8 +14,8 @@
     - 2: {
 
       - id: 2,
-      - username: "mq",
-      - email: "mkue@ism.btm",
+      - username: "horfe",
+      - about-me: "writer from paris",
       - photoId: [3,4,5,8,9]
 
     }
