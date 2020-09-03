@@ -17,7 +17,7 @@ User has_many photos (foreignKey userId)
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
 | description   | string      | not null, indexed,        |
-| url           | string      | not null, indexed, unique |
+| url           | string      | not null, indexed,        |
 | userId        | integer     | not null, indexed,        |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
