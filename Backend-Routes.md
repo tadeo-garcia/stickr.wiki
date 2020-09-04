@@ -22,5 +22,6 @@
     * Returns all photos associated to that userId
   * _GET api/photos/:id_
     * Returns an individual photo associated to a photo of that id, belonging to a certain user
-
+  * _GET api/photos/_ 
+    * Returns all photos in database, to show in the general feed
 
