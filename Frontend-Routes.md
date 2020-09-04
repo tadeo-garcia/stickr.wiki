@@ -19,7 +19,7 @@ The following will render in the App between NavBar and Footer:
 * /signup
   * SessionFormComponent
 
-* /home
+* /dashboard
   * DashboardComponent
 
 * /user/:id
