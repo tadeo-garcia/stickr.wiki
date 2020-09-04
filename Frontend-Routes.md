@@ -20,7 +20,7 @@ The following will render in the App between NavBar and Footer:
   * SessionFormComponent
 
 * /dashboard
-  * DashboardComponent
+  * DashboardComponent (Feed of all in database)
 
 * /user/:id
   * UserComponent
